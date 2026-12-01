@@ -9,7 +9,7 @@ description = "Typed, offline-testable client for official IBGE SIDRA APIs"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "Rodrigo Teodoro", email = "rodrigoteodoro.90@gmail.com" }]
+authors = [{ name = "Rodrigo Teodoro", email = "rteoo@users.noreply.github.com" }]
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Intended Audience :: Developers",
